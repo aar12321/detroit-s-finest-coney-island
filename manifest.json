@@ -1,0 +1,37 @@
+{
+  "business": "Detroit's Finest Coney Island",
+  "vertical": "restaurant",
+  "category": "Coney diner",
+  "city": "Detroit MI",
+  "slug": "detroit-s-finest-coney-island",
+  "art_direction": "Soul-food amber warmth; inviting serif display",
+  "theme_key": "soul-amber",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#1C1410",
+    "paper": "#FFF9F0",
+    "accent": "#D97706",
+    "secondary": "#059669"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(313) 331-3730",
+    "address": "13337 E Jefferson Ave, Detroit MI 48215",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
